@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0169-majority-element) |
+| [0290-word-pattern](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0290-word-pattern) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/1674-minimum-moves-to-make-array-complementary) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0020-valid-parentheses) |
+| [0290-word-pattern](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0290-word-pattern) |
 | [0541-reverse-string-ii](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0541-reverse-string-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0796-rotate-string](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0796-rotate-string) |
