@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3894-traffic-signal-color](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3115-maximum-prime-difference](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/3115-maximum-prime-difference) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3871-count-commas-in-range-ii](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3894-traffic-signal-color](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
