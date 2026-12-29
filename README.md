@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0169-majority-element) |
 | [0410-split-array-largest-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0494-target-sum) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0704-binary-search](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0704-binary-search) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0070-climbing-stairs) |
 | [0410-split-array-largest-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0494-target-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0078-subsets) |
+| [0494-target-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0494-target-sum) |
 ## Counting
 |  |
 | ------- |
@@ -334,4 +337,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0169-majority-element) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Kunalsingh6397/LeetCode-Problem/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
